@@ -336,15 +336,21 @@ mix docs
 
 View documentation:
 ```bash
+mix docs
 open doc/index.html
 ```
 
 ## CI/CD
 
-The project includes GitHub Actions workflows that run on every push and pull request:
+The project includes GitHub Actions workflows:
 
-- Automated testing
-- Code formatting checks
-- Credo static analysis
-- Sobelow security scanning
-- Compilation with warnings as errors
+### Continuous Integration (on every push/PR):
+- **Tests**: Run the full test suite with 98.3% coverage
+- **Code Quality**: Formatting checks, Credo (strict mode), Sobelow security analysis
+- **Compilation**: Warnings treated as errors
+
+### README Deployment (on push to master):
+- **Deploy**: Publish README to GitHub Pages
+- **View online**: https://taras-tyshko.github.io/job_orchestrator/
+
+All checks must pass before merging.
