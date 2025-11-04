@@ -1,0 +1,13 @@
+[
+  verbose: true,
+  private: false,
+  skip: false,
+  router: "lib/job_orchestrator_web/router.ex",
+  exit: "high",
+  format: "txt",
+  out: "",
+  threshold: "low",
+  ignore: [],
+  ignore_files: []
+]
+

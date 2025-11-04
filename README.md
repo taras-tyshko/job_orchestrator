@@ -64,7 +64,7 @@ asdf plugin add elixir https://github.com/asdf-vm/asdf-elixir.git
 
 3. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone git@github.com:taras-tyshko/job_orchestrator.git
 cd job_orchestrator
 ```
 
@@ -91,7 +91,7 @@ If you prefer to install Elixir and Erlang manually:
 
 2. Clone and setup:
 ```bash
-git clone <repository-url>
+git clone git@github.com:taras-tyshko/job_orchestrator.git
 cd job_orchestrator
 mix deps.get
 mix compile
